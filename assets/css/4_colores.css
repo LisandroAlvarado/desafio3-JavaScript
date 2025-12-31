@@ -1,0 +1,24 @@
+body {
+    display: flex;
+}
+
+div {
+    width: 200px;
+    height: 200px;
+}
+
+#div-1 {
+    background-color: blue;
+}
+
+#div-2 {
+    background-color: red;
+}
+
+#div-3 {
+    background-color: green;
+}
+
+#div-4 {
+    background-color: yellow;
+}
